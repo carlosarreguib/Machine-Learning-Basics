@@ -60,5 +60,5 @@ Models that find hidden patterns without labels.
 
 1. Clone this repository:  
    ```bash
-   git clone https://github.com/your_username/your_repository.git
+   git clone https://github.com/carlosarreguib/Machine-Learning-Basics.git
    cd your_repository
