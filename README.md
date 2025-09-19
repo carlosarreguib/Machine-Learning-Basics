@@ -1,52 +1,52 @@
 # Machine-Learning-Basics
 
-This repository contains educational examples of **how to train and fit different Machine Learning algorithms** using **synthetic datasets**.  
-The goal is to help students and beginners in data science understand:
+Este repositorio contiene ejemplos educativos de **cómo entrenar y ajustar diferentes algoritmos de Machine Learning** usando conjuntos de **datos sintéticos**.
+El objetivo es ayudar a estudiantes y principiantes en ciencia de datos a comprender:
 
-- The main idea behind each algorithm.  
-- How to implement it in Python.  
-- How to train it with simulated data.  
-- Which metrics are used to evaluate the model fit.  
+- La idea principal detrás de cada algoritmo.
+- Cómo implementarlo en Python.
+- Cómo entrenarlo con datos simulados.
+- Qué métricas se utilizan para evaluar el ajuste del modelo.
 
 ---
 
 ## 📚 Contents
 
-The repository is organized according to the main types of machine learning:
+El repositorio está organizado de acuerdo con los principales tipos de aprendizaje automático:
 
-### 1. Supervised Learning
-Models trained with labeled data (known answers).
-- **Classification**  
+### 1. Aprendizaje Supervisado
+Modelos entrenados con datos etiquetados (respuestas conocidas).
+- **Clasificación**  
   - Naive Bayes  
-  - Logistic Regression  
+  - Regresión Logística  
   - K-Nearest Neighbors (KNN)  
   - Random Forest  
   - Support Vector Machine (SVM)  
-  - Decision Trees  
+  - Árboles de Decisión  
 
-- **Regression**  
-  - Simple Linear Regression  
-  - Multiple Linear Regression  
-  - Lasso Regression  
+- **Regresión**  
+  - Regresión Lineal Simple 
+  - Regresión Lineal Múltiple  
+  - Regresión de Lasso  
 
-### 2. Unsupervised Learning
-Models that find hidden patterns without labels.
+### 2. Aprendizaje No Supervisado
+Modelos que encuentran patrones ocultos sin etiquetas.
 - **Clustering**: K-Means, DBSCAN  
-- **Dimensionality Reduction**: PCA, ICA  
-- **Association**: Apriori, FP-Growth  
-- **Anomaly Detection**: Z-score, Isolation Forest  
+- **Reducción de Dimensionalidad**: PCA, ICA  
+- **Asociación**: Apriori, FP-Growth  
+- **Detección de Anomalía**: Z-score, Isolation Forest  
 
-### 3. Semi-Supervised Learning
+### 3. Aprendizaje Semi-Supervisado 
 - Self-Training  
 - Co-Training  
 
-### 4. Reinforcement Learning
+### 4. Aprendizaje por Refuerzo
 - Q-Learning (Model-Free)  
-- Model-Based Approaches  
+- Enfoques basados en Modelos  
 
 ---
 
-## ⚙️ Technologies used
+## ⚙️ Tecnología utilizada
 
 - Python 3.x  
 - [scikit-learn](https://scikit-learn.org/stable/)  
@@ -56,9 +56,9 @@ Models that find hidden patterns without labels.
 
 ---
 
-## 🚀 How to use this repository
+## 🚀 Cómo usar este repositorio
 
-1. Clone this repository:  
+1. Clonar este repositorio:  
    ```bash
    git clone https://github.com/carlosarreguib/Machine-Learning-Basics.git
-   cd your_repository
+   cd tu_repositorio
